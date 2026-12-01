@@ -1,0 +1,31 @@
+{
+  "destination": "<bot destination id>",
+  "trigger": [
+    {
+      "type": "message",
+      "timestamp": 1764553397000,
+      "webhookEventId": "<webhookEventId>",
+      "replyToken": "<replyToken>",
+      "deliveryContext": {"isRedelivery": false},
+      "source": {"type": "group", "groupId": "<groupId>", "userId": "<userId>"},
+      "message": {
+        "id": "<message id>",
+        "type": "text",
+        "text": "@官方帳號 對帳",
+        "mention": {"mentionees": [{"isSelf": true, "userId": "<bot userId>", "type": "user"}]}
+      }
+    }
+  ],
+  "buffered": [
+    {
+      "type": "message",
+      "timestamp": 1764553200000,
+      "webhookEventId": "<webhookEventId>",
+      "deliveryContext": {"isRedelivery": true},
+      "source": {"type": "group", "groupId": "<groupId>", "userId": "<userId>"},
+      "message": {"id": "<message id>", "type": "text", "text": "醬燒排骨"}
+    }
+  ],
+  "part": 1,
+  "parts": 1
+}
