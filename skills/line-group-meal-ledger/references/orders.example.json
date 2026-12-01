@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "closed_at": "09:48",
+  "trigger_msg": "<收單訊息 message id>",
+  "total": 600,
+  "count": 7,
+  "items": [
+    {"line_name": "成員A", "real_name": "成員A本名", "item": "滷雞腿便當", "amount": 85},
+    {"line_name": "成員G", "real_name": "成員G本名", "item": "醬燒排骨飯", "amount": 80, "note": "09:13 中繼站未轉送，依使用者截圖補登"}
+  ],
+  "pending": [],
+  "ledger_rows": {"lunch": [20, 26]},
+  "drinks": {
+    "meal": "下午飲料",
+    "shop": "範例茶飲店",
+    "menu": "menus/2026-12-01/<message_id>.jpg",
+    "closed_at": "13:59",
+    "trigger_msg": "<message id>",
+    "close_msgs": ["<message id>"],
+    "payers": ["成員A", "成員E", "成員H"],
+    "game_total": 370,
+    "per_payer": 124,
+    "game_items": [["成員A", "蕎麥茶 無糖 微冰", "55"]],
+    "self_pay": [["成員H", "紅茶 一分糖 微冰", "40"]],
+    "total": 485,
+    "count": 9,
+    "pending": [],
+    "corrected_at": "14:22",
+    "notes": ["14:05 owner @「大杯」：成員E 紅茶拿鐵改大杯 65，重算分攤並冪等重寫流水帳"]
+  }
+}
