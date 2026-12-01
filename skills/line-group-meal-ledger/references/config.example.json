@@ -1,0 +1,22 @@
+{
+  "owner_user_id": "<owner LINE userId>",
+  "owner_display_name": "<owner 顯示名稱>",
+  "owner_alt_display_names": ["<owner 公務機顯示名稱>"],
+  "owner_alt_user_ids": [],
+  "proxy_display_names": ["<代理人1 顯示名稱>", "<代理人2 顯示名稱>"],
+  "proxy_user_ids": [],
+  "proxy_note": "代理人的收單、@、儲值等同 owner；餘額只私訊 owner",
+  "report_to": "<owner LINE userId>",
+  "group_id": "<LINE groupId>",
+  "group_name": "<群組名稱>",
+  "spreadsheet_id": "<Google 試算表 ID>",
+  "spreadsheet_url": "<Google 試算表網址>",
+  "workdays": "週一到週五，國定假日除外",
+  "roster": [
+    {"line_name": "成員A", "real_name": "成員A本名", "aliases": ["阿A"], "start_balance": 1000},
+    {"line_name": "成員K", "real_name": "成員K", "aliases": [], "start_balance": 200}
+  ],
+  "pending": {},
+  "ignore_note": "群組裡不點餐、不在名單的成員不用管",
+  "start_balance_note": "名單 D 欄是起始日的餘額"
+}
